@@ -1,6 +1,6 @@
 Welcome to the https://github.com/Cristie/LiveSDK-for-Android[LiveSDK-for-Android] Wiki.
 
-https://play.google.com/apps/publish/?account=8649873462404119465#AppListPlace[Cristie on Google Play ]
+https://play.google.com/apps/publish/?account=8649873462404119465#AppListPlace[Cristie on Google Play Console ]
 
 
 Copyright(c)Christine Sindelar. All Rights Reserved.
